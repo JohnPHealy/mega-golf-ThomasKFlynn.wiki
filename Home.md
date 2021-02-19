@@ -18,3 +18,10 @@ The controls are entirely Keyboard based, let's give that aiming and a rest from
 ## Level Sketches
 
 https://imgur.com/a/9L61ONM
+
+## References
+
+All textures used are not my own. All textures were taken from Google images as reference for real world map materials.
+All SFX are not my own. They were downloaded from a public One Drive - https://drive.google.com/drive/folders/1Wl9L-nJnSTbgWQBddxEQRdECofS-LGQx
+Practice materials were used at the beginning of develop. These are copywrite free assets which can be viewed here - https://www.kenney.nl/assets/minigolf-kit
+Due to issues in development with mesh renders and the ProBuilder experimental boolean tool not being able to accurately represent a hole for the ball to fall into, the asset "holeOpen" was used in place of a custom hole object from the above copywrite free assets. The hole flag was also used from this asset set.
